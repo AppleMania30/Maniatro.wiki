@@ -1,7 +1,5 @@
-### Maniatro - Wiki Oficial
-Autor: AppleMania (Hugo)
-Inicio del proyecto: 22 de mayo de 2025
+Este es el documento oficial para toda la información acerca del mod de Balatro, Maniatro. Este mod ha sido creado por mi, AppleMania/Hugo, junto a otras personas que me han dado ideas a lo largo del desarrollo. El mod empezó el 22 de mayo de 2025. Empezó como un experimento a la hora de hacer sprites para el juego, pero fui influenciado por bastantes ideas en mi cabeza, y por otros mods de los cuales me han servido de ayuda a la hora de programar y saber el lenguaje principal de Steamodded.
 
-Maniatro es un mod para Balatro creado por mi con el objetivo de añadir contenido caótico y divertido al juego base. Inicialmente comenzó como un proyecto de sprites, pero fue creciendo hasta convertirse lo que hoy.
+Quiero agradecer a Yahiamice y su mod Yahimod por ser el que me ha hecho avanzar en este mod. Sin él, el mod no sería lo que es ahora.
 
-El mod está dividido en Waves, que son paquetes de contenido que se añaden periódicamente.
+En un principio, el mod solo iba a añadir Jokers para hacer más diverso y caótico el juego base, pero gracias a búsquedas recientes, puedo implementar aún más cosas para el mod, por lo que añadiré más funciones para hacerlo incluso más variado y caótico que nunca. Este documento contendrá todo el contenido que hay dentro de Maniatro. Esto lo hago por un lado por si alguien es curioso y quiere ver cómo organizo mis ideas, y por otra parte esto es para mí mismo, para establecer mis objetivos a la hora de hacer el mod y organizarme correctamente.
